@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Godspower Frontend Developer</title>
+
+  <!-- Import a modern web font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body, html {
+      height: 100%;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      background: #f9f9f9;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100%;
+      padding: 0 20px;
+      background: linear-gradient(135deg, #E8F3FF, #fdf5ec10);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .container__name {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+    .container__subtitle {
+      font-size: 1.4rem;
+      color: #555;
+      margin-bottom: 35px;
+      font-weight: 400;
+    }
+    .container__btn {
+      padding: 16px 32px;
+      font-size: 1.05rem;
+      color: #fff;
+      background: #5C8DF6;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      font-weight: 600;
+    }
+    .container__btn:hover {
+      background: #4A75D9;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container__name {
+        font-size: 2.2rem;
+      }
+      .container__subtitle {
+        font-size: 1.2rem;
+      }
+      .container__btn {
+        padding: 12px 24px;
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="container">
+    <h1 class="container__name">Chibundu Godspower Nzubechi</h1>
+    <p class="container__subtitle">I build modern, responsive user interfaces that delight users.</p>
+    <button class="container__btn" onclick="location.href='#projects'">project link</button>
+  </section>
+
+</body>
+</html>
